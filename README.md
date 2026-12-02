@@ -76,3 +76,5 @@ Evaluated deterministically (`temperature=0.0`, `think=False`) via **[Softsasi E
 
 - **Technical Report (4-Page PDF):** [`Softsasi_Enterprise_AI_Suite_Technical_Report.pdf`](https://github.com/Softsasi/-Softsasi-AI-Suite/blob/main/evals/paper/Softsasi_Enterprise_AI_Suite_Technical_Report.pdf)
 - **Full 430-Case Benchmark Runner (`SQLite` Text-to-SQL, `FEVER`, `<tool_call>`, `JSON`):** [`eval_runner.py`](https://github.com/Softsasi/-Softsasi-AI-Suite/blob/main/evals/eval_runner.py)
+
+- **Zenodo Technical Report DOI:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24757016.svg)](https://doi.org/10.5281/zenodo.24757016) (`10.5281/zenodo.24757016`)
